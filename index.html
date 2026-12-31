@@ -175,6 +175,19 @@ footer .mark svg{width:40px;height:40px}
 .tiles span:hover :is(b,em),.tiles span.lit :is(b,em){color:var(--th,#fff)}
 .p-tager .tiles b{font-size:32px}
 .p-tager .tiles span:hover b i,.p-tager .tiles span.lit b i{animation:bob .5s ease-in-out infinite alternate}
+/* --- Alabqary: simplified sub-edition under Tager --- */
+.sub{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:-16px;background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:14px;padding:20px 22px;min-width:0}
+.sub-info{display:flex;align-items:flex-start;gap:14px;flex:1 1 340px;min-width:0}
+.sub-pi{width:46px;height:46px;border-radius:12px;flex:none;display:grid;place-content:center;background:#F1F5F9;color:#64748B;font-size:21px}
+.sub h4{font-family:Alexandria,sans-serif;font-size:1.12rem;line-height:1.5;color:#334155;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.sub .badge{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:12px;font-weight:600;color:#475569;background:#E2E8F0;border-radius:999px;padding:2px 11px;white-space:nowrap;line-height:1.7}
+.sub p{color:var(--mute);font-size:.95rem;margin:4px 0 0}
+.sub .row{flex:none}
+.project .sub .btn{background:#64748B;border-color:#64748B}
+.project .sub .btn.alt{background:transparent;color:#475569}
+.project .sub .btn:hover{box-shadow:0 10px 20px -10px #64748B}
+@media(max-width:800px){.sub{margin-top:-10px;padding:18px}}
+@media(max-width:600px){.sub .row{flex:1 1 100%}}
 .p-sofra{background:#FFFCF6}
 .p-sofra .win{background:#FAF9F7;box-shadow:0 22px 40px -24px #DA291C}
 .p-sofra .tiles em{font-size:12.5px;line-height:1.55}
@@ -307,6 +320,19 @@ html{scroll-behavior:auto}
       <div class="bar"><i></i><i></i><i></i></div>
       <div class="screen tiles"><span style="--tc:#0284C7;--ts:#E0F2FE"><b><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></b><em data-en="Supermarket">سوبرماركت</em></span><span style="--tc:#DC2626;--ts:#FEE2E2"><b><i class="fa-solid fa-utensils" aria-hidden="true"></i></b><em data-en="Restaurants">مطاعم</em></span><span style="--tc:#D97706;--ts:#FEF3C7"><b><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></b><em data-en="Mobiles &amp; computers">موبايلات وكمبيوترات</em></span><span style="--tc:#7C3AED;--ts:#EDE9FE"><b><i class="fa-solid fa-plug" aria-hidden="true"></i></b><em data-en="Home appliances">أجهزة كهربائية</em></span><span style="--tc:#DB2777;--ts:#FCE7F3"><b><i class="fa-solid fa-shirt" aria-hidden="true"></i></b><em data-en="Clothing">ملابس</em></span><span style="--tc:#16A34A;--ts:#DCFCE7"><b><i class="fa-solid fa-prescription-bottle-medical" aria-hidden="true"></i></b><em data-en="Pharmacies">صيدليات</em></span></div>
     </a>
+    <div class="sub">
+      <div class="sub-info">
+        <span class="sub-pi"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
+        <div>
+          <h4><span data-en="Alabqary">برنامج العبقري</span><span class="badge" data-en="Simplified edition">نسخة مبسطة</span></h4>
+          <p data-en="Fewer features than Tager and it doesn't include everything Tager offers — ideal if you're looking for a simpler solution.">إمكانياته أقل ولا يشمل كل خصائص برنامج تاجر، مناسب لمن يبحث عن حل أبسط.</p>
+        </div>
+      </div>
+      <div class="row">
+        <a class="btn" href="http://alabqary.runasp.net/Admin/Cashier/Cashier/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span data-en="Explore the demo">استعراض الديمو</span></a>
+        <a class="btn alt" data-wa="201013395990" data-wa-ar="مرحبًا HTA، أريد الاستفسار عن برنامج العبقري (النسخة المبسطة من تاجر)" data-wa-en="Hello HTA, I would like to ask about Alabqary (the simplified edition of Tager)" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <span data-en="Request the product">اطلب المنتج</span></a>
+      </div>
+    </div>
   </article>
 
   <article class="project p-sofra" style="--c:#C22418;--cb:#FFC72C">
