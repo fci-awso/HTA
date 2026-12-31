@@ -26,10 +26,10 @@ a:focus-visible,button:focus-visible{outline:3px solid #00A4EF;outline-offset:3p
 .wrap{width:min(1100px,100% - 40px);margin-inline:auto}
 header{position:sticky;top:0;z-index:5;background:rgba(240,246,251,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav{display:flex;align-items:center;gap:22px;height:68px;font-weight:500}
-.logo{font-weight:800;margin-inline-end:auto;display:flex;align-items:center;gap:10px;white-space:nowrap}
-.logo .word{display:flex;flex-direction:column;line-height:1.35}
-.logo .name{font-size:1.02rem}
-.logo .sub{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:.72rem;font-weight:600;color:var(--mute)}
+.logo{font-weight:800;margin-inline-end:auto;display:flex;align-items:center;gap:10px;white-space:nowrap;flex:none;min-width:0}
+.logo .word{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.25;text-align:start}
+.logo .name{font-family:Alexandria,sans-serif;font-size:1.2rem;font-weight:800;line-height:1.15;letter-spacing:.05em;color:var(--ink)}
+.logo .tagline{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:.78rem;font-weight:600;line-height:1.35;color:var(--mute);border:0;background:none;padding:0;margin:0;white-space:nowrap}
 .mark{display:grid;place-content:center;width:42px;height:42px;border-radius:11px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px -6px rgba(0,103,184,.35);flex:none;animation:pulse 3s ease-in-out infinite}
 .mark svg{width:31px;height:31px;display:block}
 @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(0,164,239,.20)}}
@@ -176,7 +176,7 @@ footer .mark svg{width:40px;height:40px}
 .p-tager .tiles b{font-size:32px}
 .p-tager .tiles span:hover b i,.p-tager .tiles span.lit b i{animation:bob .5s ease-in-out infinite alternate}
 /* --- Alabqary: simplified sub-edition under Tager --- */
-.sub{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:-16px;background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:14px;padding:20px 22px;min-width:0}
+.project .sub{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:-16px;background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:14px;padding:20px 22px;min-width:0}
 .sub-info{display:flex;align-items:flex-start;gap:14px;flex:1 1 340px;min-width:0}
 .sub-pi{width:46px;height:46px;border-radius:12px;flex:none;display:grid;place-content:center;background:#F1F5F9;color:#64748B;font-size:21px}
 .sub h4{font-family:Alexandria,sans-serif;font-size:1.12rem;line-height:1.5;color:#334155;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
@@ -186,8 +186,8 @@ footer .mark svg{width:40px;height:40px}
 .project .sub .btn{background:#64748B;border-color:#64748B}
 .project .sub .btn.alt{background:transparent;color:#475569}
 .project .sub .btn:hover{box-shadow:0 10px 20px -10px #64748B}
-@media(max-width:800px){.sub{margin-top:-10px;padding:18px}}
-@media(max-width:600px){.sub .row{flex:1 1 100%}}
+@media(max-width:800px){.project .sub{margin-top:-10px;padding:18px}}
+@media(max-width:600px){.project .sub .row{flex:1 1 100%}}
 .p-sofra{background:#FFFCF6}
 .p-sofra .win{background:#FAF9F7;box-shadow:0 22px 40px -24px #DA291C}
 .p-sofra .tiles em{font-size:12.5px;line-height:1.55}
@@ -236,7 +236,7 @@ header{max-height:100vh;overflow-y:auto}
 .work{padding-top:52px}
 .btn{padding:10px 16px}
 }
-@media(max-width:430px){.logo .sub{display:none}.logo .name{font-size:.92rem}}
+@media(max-width:430px){.logo{gap:8px}.logo .mark{width:36px;height:36px;border-radius:10px}.logo .mark svg{width:29px;height:29px}.logo .name{font-size:1.02rem}.logo .tagline{font-size:.68rem}#lang{padding:4px 9px;font-size:13px}}
 @media(max-width:360px){
 h1{font-size:2rem}
 .hero p{font-size:1.02rem}
@@ -258,7 +258,7 @@ html{scroll-behavior:auto}
   <nav class="wrap" id="nav">
     <a class="logo" href="#top" aria-label="HTA">
       <span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="hla" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F25022"/><stop offset=".42" stop-color="#E86A17"/><stop offset=".6" stop-color="#8FAE00"/><stop offset="1" stop-color="#7FBA00"/></linearGradient><linearGradient id="hra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00A4EF"/><stop offset=".45" stop-color="#2FAE8F"/><stop offset=".68" stop-color="#A8C400"/><stop offset="1" stop-color="#FFB900"/></linearGradient><linearGradient id="hba" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FBA00"/><stop offset=".5" stop-color="#00A4EF"/><stop offset="1" stop-color="#FFB900"/></linearGradient></defs><path fill="url(#hla)" d="M16 5c5.5 0 9 4 9 10v34c0 6-3.5 10-9 10-5.5 0-9-3.4-9-8.6C7 38 9.4 26 7 13.6 7 8.4 10.5 5 16 5z"/><path fill="url(#hra)" d="M48 5c-5.5 0-9 4-9 10v34c0 6 3.5 10 9 10 5.5 0 9-3.4 9-8.6 0-12.4-2.4-24.4 0-36.8C57 8.4 53.5 5 48 5z"/><path fill="url(#hba)" stroke="#fff" stroke-width="2.4" d="M20.5 27.5C28.5 21.8 35.5 21.8 43.5 27.5v9.5c-8-5.7-15-5.7-23 0z"/><path fill="none" stroke="rgba(255,255,255,.45)" stroke-width="2.6" stroke-linecap="round" d="M13.5 12c-1.6 10-1.8 24-.4 38"/></svg></span>
-      <span class="word"><span class="name" dir="ltr">HTA</span><span class="sub" data-en="Software company">للحلول البرمجية</span></span>
+      <span class="word"><span class="name" dir="ltr">HTA</span><span class="tagline" data-en="Software Solutions">للحلول البرمجية</span></span>
     </a>
     <a class="links" href="#about" data-en="About">عن الشركة</a>
     <a class="links" href="#why" data-en="Why us">لماذا نحن</a>
