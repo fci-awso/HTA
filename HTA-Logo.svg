@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EA4335"/>
+      <stop offset=".52" stop-color="#EA4335"/>
+      <stop offset=".78" stop-color="#4285F4"/>
+      <stop offset="1" stop-color="#4285F4"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34A853"/>
+      <stop offset=".52" stop-color="#34A853"/>
+      <stop offset=".78" stop-color="#FBBC05"/>
+      <stop offset="1" stop-color="#FBBC05"/>
+    </linearGradient>
+    <linearGradient id="bridge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EA4335"/>
+      <stop offset=".38" stop-color="#FBBC05"/>
+      <stop offset=".68" stop-color="#34A853"/>
+      <stop offset="1" stop-color="#4285F4"/>
+    </linearGradient>
+  </defs>
+  <!-- left pillar of the H, curved inner edge -->
+  <path fill="url(#left)" d="M104 118
+    C104 96 118 82 140 82 L172 82
+    C194 82 208 96 208 118 L208 394
+    C208 416 194 430 172 430 L140 430
+    C118 430 104 416 104 394 Z"/>
+  <!-- right pillar of the H, curved inner edge -->
+  <path fill="url(#right)" d="M304 118
+    C304 96 318 82 340 82 L372 82
+    C394 82 408 96 408 118 L408 394
+    C408 416 394 430 372 430 L340 430
+    C318 430 304 416 304 394 Z"/>
+  <!-- curved bridge joining the pillars -->
+  <path fill="url(#bridge)" d="M188 232
+    C228 206 284 206 324 232
+    L324 282
+    C284 256 228 256 188 282 Z"/>
+</svg>
